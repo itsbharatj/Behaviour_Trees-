@@ -15,6 +15,7 @@ class Action(Behaviour):
     
     def setup(self): 
         '''
+        One-time run. 
         Setup one time things and initilizations. 
         Delayed one-time initialisation that would otherwise interfere
         with offline rendering of this behaviour in a tree to dot graph
@@ -28,8 +29,9 @@ class Action(Behaviour):
         Minimal initialisation implementation.
  
         When is this called?
+            If it is ticked again after it's termination 
             The first time the behaviour is ticked and anytime the
-            status is not RUNNING thereafter.
+            status is not RUNNING thereafter. 
  
         What to do here?
             Any initialisation you need before putting your behaviour
